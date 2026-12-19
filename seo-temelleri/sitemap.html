@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sitemap Nedir? Nasıl Hazırlanır? | Teknik SEO Çalışma Sitem</title>
+  <meta name="description" content="sitemap.xml dosyasının ne olduğunu, nasıl hazırlandığını ve Google Search Console'a nasıl gönderildiğini anlatan çalışma notum.">
+  <link rel="canonical" href="https://minesssnl.github.io/seo-temelleri/sitemap.html">
+</head>
+<body>
+  <p><a href="/">Ana sayfa</a> &gt; <a href="/seo-temelleri/">SEO Temelleri</a> &gt; Sitemap</p>
+
+  <h1>Sitemap Nedir?</h1>
+  <p>Sitemap, bir sitedeki sayfaların listesini içeren bir dosyadır. Çoğu zaman sitemap.xml adıyla sitenin ana dizininde durur. Arama motorlarına "sitemde şu sayfalar var" demenin en doğrudan yoludur.</p>
+
+  <h2>Neden gerekli?</h2>
+  <p>Google siteleri normalde linkleri takip ederek keşfeder. Yeni bir sitede, çok az link alan sayfalarda ya da çok büyük sitelerde bazı sayfalar kaçırılabilir. Sitemap bu sayfaların bulunmasını hızlandırır. Küçük bir sitede şart değildir, ama kurması kolaydır ve zararı yoktur.</p>
+
+  <h2>Basit bir örnek</h2>
+  <pre>&lt;urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"&gt;
+  &lt;url&gt;
+    &lt;loc&gt;https://minesssnl.github.io/&lt;/loc&gt;
+  &lt;/url&gt;
+&lt;/urlset&gt;</pre>
+  <p>Her sayfa için bir url bloğu açılır ve adres loc etiketinin içine yazılır.</p>
+
+  <h2>Nelere dikkat edilir?</h2>
+  <p>Sitemap'e yalnızca indekslenmesini istediğin sayfaları koy. noindex verdiğin ya da başka bir sayfaya yönlendirilen adresleri listeye ekleme. Adreslerin tam yazıldığından, yani https ile başlayıp sitenin gerçek adresini taşıdığından emin ol.</p>
+
+  <h2>Google'a nasıl gönderilir?</h2>
+  <p>Google Search Console'da Site Haritaları bölümüne girip sitemap.xml adresini yazman yeterli. Ayrıca robots.txt dosyasına bir Sitemap satırı ekleyerek botlara dosyanın yerini gösterebilirsin. Yeni sitelerde ilk günlerde durumun hata görünmesi normaldir, bir süre sonra düzelir.</p>
+</body>
+</html>
