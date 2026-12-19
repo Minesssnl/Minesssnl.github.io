@@ -3,13 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>robots.txt Nedir? | Teknik SEO Çalışma Sitem</title>
-  <meta name="description" content="robots.txt dosyasının ne işe yaradığını anlatan çalışma notum.">
+  <title>robots.txt Nedir? Ne İşe Yarar? | Teknik SEO Çalışma Sitem</title>
+  <meta name="description" content="robots.txt dosyasının ne olduğunu, nasıl çalıştığını ve sık yapılan hataları sade bir dille anlatan çalışma notum.">
   <link rel="canonical" href="https://minesssnl.github.io/seo-temelleri/robots-txt.html">
 </head>
 <body>
   <p><a href="/">Ana sayfa</a> &gt; <a href="/seo-temelleri/">SEO Temelleri</a> &gt; robots.txt</p>
+
   <h1>robots.txt Nedir?</h1>
-  <p>robots.txt, arama motoru botlarına sitede hangi alanlara girebileceklerini söyleyen bir dosyadır.</p>
-</body>
-</html>
+  <p>robots.txt, bir sitenin ana dizininde duran küçük bir metin dosyasıdır. Googlebot gibi arama motoru botları siteye geldiğinde ilk olarak bu dosyaya bakar ve hangi bölümleri tarayabileceklerini, hangilerine girmemeleri gerektiğini buradan öğrenir.</p>
+
+  <h2>Neden kullanılır?</h2>
+  <p>Büyük sitelerde botların her sayfaya ayıracağı süre sınırlıdır. Yönetim paneli, sepet ya da filtre sayfaları gibi işe yaramayan alanlar engellenirse bot zamanını önemli sayfalara harcar. Küçük sitelerde ise dosyanın asıl işi, botlara sitemap'in yerini göstermektir.</p>
+
+  <h2>Basit bir örnek</h2>
+  <pre>User-agent: *
+Allow: /
+Disallow: /gizli/
+
+Sitemap: https://minesssnl.github.io/sitemap.xml</pre>
+  <p>Bu örnekte tüm botlara siteyi taramaları söyleniyor, yalnızca /gizli/ klasörü dışarıda bırakılıyor. Son satır da botlara sitemap dosyasının adresini veriyor.</p>
+
+  <h2>Sık yapılan hata</h2>
+  <p>robots.txt bir sayfayı Google'dan gizlemez. Engellenen bir sayfaya başka bir site link verirse Google adresi yine de gösterebilir. Bir sayfayı aramalardan çıkarmak için noindex etiketi kullanılır.
